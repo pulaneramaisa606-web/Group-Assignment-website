@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Report — Discover Lesotho</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Discover <span>Lesotho</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="stories.html">Travel Stories</a></li>
+        <li><a href="attractions.html">Top Attractions</a></li>
+        <li><a href="tips.html">Travel Tips</a></li>
+        <li><a href="gallery.html">Gallery &amp; Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- REPORT CONTENT -->
+  <div class="report-body">
+
+    <!-- Cover -->
+    <div class="report-cover">
+      <div style="font-size:0.72rem; font-weight:700; letter-spacing:0.25em; text-transform:uppercase; color: var(--clr-gold); margin-bottom:14px;">
+      </div>
+      <h1>Design Report</h1>
+      <h1 style="color:#fff; font-size:1.5rem; font-weight:400; font-style:italic;">
+        Destination Travel Blog &amp; Digital Storytelling Website
+      </h1>
+      <p style="margin-top:20px; color:rgba(255,255,255,0.5);">
+        Program: DBRTV
+      </p>
+    </div>
+
+    <!-- Section 1: Overview -->
+    <div class="report-section">
+      <h2>1. Project Overview</h2>
+      <p>
+        <strong>Website Title:</strong> Discover Lesotho — Kingdom in the Sky<br />
+        <strong>Purpose:</strong> A destination travel blog and digital storytelling website promoting tourism in Lesotho to both local and international audiences.<br />
+        <strong>Technology:</strong> HTML5 and CSS3 only (no JavaScript), hosted on GitHub Pages / Netlify.<br />
+        <strong>Pages:</strong> 5 pages (Home, Travel Stories, Top Attractions, Travel Tips, Gallery &amp; Contact) plus 1 Design Report page.
+      </p>
+    </div>
+
+    <!-- Section 2: Design Decisions -->
+    <div class="report-section">
+      <h2>2. Design Decisions</h2>
+
+      <p><strong>Visual Identity &amp; Colour Palette</strong></p>
+      <p>
+        The website uses an earthy, warm colour palette directly inspired by Lesotho's physical landscape: deep terracotta/rust (#8B2500) evoking Lesotho's red soil and sandstone cliffs; deep mountain green (#2D5016) representing the highland grasslands and national parks; warm gold (#C8960A) reflecting the quality of Lesotho's sunlight and the country's royal traditions; and warm cream/parchment backgrounds (#FAF6EF) suggesting aged paper and natural materials. This palette avoids generic "travel website" blues and turquoises, instead choosing colours that are intrinsically Lesotho.
+      </p>
+
+      <p><strong>Typography</strong></p>
+      <p>
+        Three Google Font families were chosen to establish a clear typographic hierarchy:
+      </p>
+      <ul>
+        <li><strong>Playfair Display</strong> (serif, display) — for all major headings, hero text, and section titles. Its editorial, magazine quality evokes prestige and authority, appropriate for a travel destination brand.</li>
+        <li><strong>Raleway</strong> (sans-serif) — for navigation, labels, buttons, and body text where clarity and readability at small sizes are essential.</li>
+        <li><strong>Lora</strong> (serif) — for storytelling body text (blog excerpts, attraction descriptions) where a warm, literary feel enhances the narrative quality.</li>
+      </ul>
+
+      <p><strong>CSS Box Model Application</strong></p>
+      <p>
+        The CSS Box Model is systematically applied throughout the site with clear, commented declarations. Key applications include:
+      </p>
+      <ul>
+        <li><strong>Padding:</strong> Used consistently in cards (.card-body: 24px 26px), buttons (.btn-primary: 16px 38px), the navigation bar, table cells, and tip cards to create breathing room within elements.</li>
+        <li><strong>Margins:</strong> Applied to create vertical rhythm between sections, card grids, blog posts, and typographic elements. The stats bar, footer grid, and split sections use margins to create balanced spatial composition.</li>
+        <li><strong>Borders:</strong> Used meaningfully, not decoratively — gold borders on images signal importance; rust left-borders on highlight items and contact details create visual hierarchy; table borders organise complex data clearly.</li>
+      </ul>
+
+      <p><strong>Layout Structure</strong></p>
+      <p>
+        CSS Grid is used for multi-column layouts (cards grid, blog grid, footer, contact grid, gallery grid). Flexbox handles navigation, stats bar, and inline components. The layout uses a max-width of 1200px with 40px horizontal padding to maintain readability on large screens while responding naturally on mobile through media queries.
+      </p>
+
+      <p><strong>Responsive Design</strong></p>
+      <p>
+        Three responsive breakpoints are implemented: 1024px (two-column adjustments), 768px (single-column stack for all major grids, adjusted padding), and 480px (mobile-specific typography and gallery adjustments). The site is fully usable on all device sizes.
+      </p>
+    </div>
+
+    <!-- Section 3: Target Market -->
+    <div class="report-section">
+      <h2>3. Tourism Target Market</h2>
+
+      <p><strong>Primary Target Markets:</strong></p>
+      <ul>
+        <li><strong>South African adventure travellers (25–45):</strong> The largest potential market by volume. South Africans can reach Lesotho easily by road and are the primary users of Sani Pass, Afriski, and highland trails. The website speaks to their desire for "hidden gem" destinations close to home.</li>
+        <li><strong>International cultural tourists (30–60):</strong> Visitors from Europe, North America, and Australia who seek authentic cultural encounters, UNESCO heritage sites, and experiences beyond mainstream African itineraries. The rock art, Basotho culture, and highland landscapes appeal strongly to this market.</li>
+        <li><strong>Eco and adventure tourists:</strong> Hikers, pony trekkers, 4x4 enthusiasts, and wildlife photographers for whom Lesotho's national parks, mountain passes, and unique highlands offer world-class experiences at significantly lower costs than comparable destinations.</li>
+        <li><strong>Winter sports enthusiasts:</strong> A niche but growing market attracted by Afriski — the only ski resort in sub-equatorial Africa — which offers a genuinely unique and shareable travel experience.</li>
+      </ul>
+
+      <p><strong>Secondary Markets:</strong></p>
+      <ul>
+        <li>Diaspora Basotho travellers reconnecting with cultural heritage</li>
+        <li>Academic researchers interested in San rock art and Basotho history</li>
+        <li>Honeymoon and special occasion travellers (Maliba Lodge)</li>
+        <li>Educational and school group tours</li>
+      </ul>
+    </div>
+
+    <!-- Section 4: Digital Storytelling Strategy -->
+    <div class="report-section">
+      <h2>4. Digital Storytelling Strategy</h2>
+
+      <p>
+        The core storytelling approach is first-person narrative — the Travel Stories page features four fully developed personal accounts from fictional travellers, each representing a different travel archetype and a different aspect of Lesotho tourism. This approach creates emotional connection and aspiration in the reader far more effectively than a simple list of attractions.
+      </p>
+
+      <p><strong>Storytelling Techniques Used:</strong></p>
+      <ul>
+        <li><strong>Pull quotes:</strong> Each blog post contains a pull quote styled with a gold left-border and rust colour — visually standing out from body text and delivering the emotional peak of each story in a single memorable line.</li>
+        <li><strong>Sensory detail:</strong> Stories describe smells, sounds, temperatures, and textures ("steaming bowls of papa with wild herbs," "the sound of skis slicing through powder snow") to transport the reader into the experience.</li>
+        <li><strong>Character and guide figures:</strong> Each story includes a named Basotho guide or local character (Thabo, 'Malebohang, 'Mamolise) who humanises the destination and reflects the warmth of its people.</li>
+        <li><strong>Narrative arc:</strong> Stories follow a classic travel narrative structure — arrival, discovery, a peak emotional moment, and departure transformed. This satisfies readers' desire for resolution and inspiration.</li>
+        <li><strong>The "best-kept secret" frame:</strong> Multiple stories use the frame of exclusive insider knowledge ("Africa's best-kept secret," "I love watching their faces when I say: Africa") to create aspiration and FOMO (fear of missing out).</li>
+      </ul>
+
+      <p><strong>Content Pillars:</strong></p>
+      <ul>
+        <li>Adventure &amp; Adrenaline (abseil, skiing, 4x4, hiking)</li>
+        <li>Culture &amp; Living Heritage (blankets, rock art, village life)</li>
+        <li>Natural Wonders (waterfalls, mountains, national parks)</li>
+        <li>Practical Travel (tips, itineraries, accommodation)</li>
+      </ul>
+
+      <p>
+        The visual strategy supports the storytelling: each page uses high-quality landscape photography as the primary visual anchor, with image captions in the gallery creating a parallel mini-narrative thread. The stat bar on the homepage uses data storytelling ("100% above 1,400m") to create memorable, shareable facts that support word-of-mouth marketing.
+      </p>
+    </div>
+
+    <!-- Section 5: Technical Summary -->
+    <div class="report-section">
+      <h2>5. Technical Summary &amp; File Structure</h2>
+      <p>The website consists of the following files:</p>
+      <ul>
+        <li><strong>index.html</strong> — Home Page with hero, stats bar, split section, feature cards, and newsletter</li>
+        <li><strong>stories.html</strong> — Travel Stories blog with 4 full narratives and a sidebar</li>
+        <li><strong>attractions.html</strong> — Top 6 Attractions with alternating image-text layout</li>
+        <li><strong>tips.html</strong> — Travel Tips with 6 info cards and 3 data tables (seasonal guide, itinerary, accommodation)</li>
+        <li><strong>gallery.html</strong> — 12-image photo gallery plus social media links and contact information</li>
+        <li><strong>report.html</strong> — This design report</li>
+        <li><strong>styles.css</strong> — Single master stylesheet with full responsive design, CSS custom properties, and comprehensive Box Model application</li>
+      </ul>
+      <p>
+        All pages are fully internally linked through a consistent sticky navigation bar. The site uses semantic HTML5 elements (nav, header, main, article, aside, footer, section) for proper document structure. No JavaScript is used anywhere in the project.
+      </p>
+    </div>
+
+    <!-- Section 6: References -->
+    <div class="report-section">
+      <h2>6. References (Harvard Style)</h2>
+      <ul>
+        <li>
+          Lesotho Tourism Development Corporation (2024) <em>Discover Lesotho: Official Tourism Guide</em>. 
+          Available at: www.ltdc.org.ls (Accessed: April 2025).
+        </li>
+        <li>
+          Mazel, A.D. (2009) 'San Rock Art in the Drakensberg and Maloti Mountains', 
+          <em>Journal of African Archaeology</em>, 7(2), pp. 241–264.
+        </li>
+        <li>
+          National Geographic (2023) <em>Lesotho: The Kingdom in the Sky</em>. 
+          Available at: www.nationalgeographic.com/travel (Accessed: April 2025).
+        </li>
+        <li>
+          TripAdvisor (2024) <em>Top Attractions in Lesotho</em>. 
+          Available at: www.tripadvisor.com/Attractions-g293817-Activities-Lesotho.html (Accessed: April 2025).
+        </li>
+        <li>
+          W3Schools (2024) <em>CSS Box Model</em>. 
+          Available at: www.w3schools.com/css/css_boxmodel.asp (Accessed: April 2025).
+        </li>
+        <li>
+          MDN Web Docs (2024) <em>CSS: Cascading Style Sheets</em>. 
+          Available at: developer.mozilla.org/en-US/docs/Web/CSS (Accessed: April 2025).
+        </li>
+      </ul>
+    </div>
+
+    <div style="text-align:center; padding: 40px 0; color: var(--clr-mid); font-size:0.88rem;">
+      <p>© 2025 Discover Lesotho </p>
+      <p style="margin-top:10px;"><a href="index.html" class="card-link">← Return to Website Homepage</a></p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3>Discover Lesotho</h3>
+         <p>Your ultimate guide to the Kingdom in the Sky — inspiring travellers to explore Africa's highest mountain kingdom.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Website Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="stories.html">Travel Stories</a></li>
+          <li><a href="attractions.html">Top Attractions</a></li>
+          <li><a href="tips.html">Travel Tips</a></li>
+          <li><a href="gallery.html">Gallery &amp; Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Report Sections</h4>
+        <ul>
+          <li><a href="#design">Design Decisions</a></li>
+          <li><a href="#market">Target Market</a></li>
+          <li><a href="#storytelling">Storytelling Strategy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Discover Lesotho</p>
+    </div>
+  </footer>
+
+</body>
+</html>
